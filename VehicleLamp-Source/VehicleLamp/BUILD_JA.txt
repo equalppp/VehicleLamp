@@ -1,0 +1,35 @@
+﻿Vehicle Lamp 2.7 β　Visual Studio用ソース
+
+差し替え　VehicleLamp.dll
+変更　src/DistantLamps.cs、src/LampRenderer.cs、src/LampOptions.cs、src/Settings.cs、
+　　　src/Patcher.cs、src/VehicleLampMod.cs、tests/Checks.cs
+新規・削除のソースファイルなし。
+更新　README_JA.txt、BUILD_JA.txt、tests/results.txt
+同梱　src/VehicleLamp.csproj、src/RouteSignals.cs、src/LampGeometry.cs、src/LampLogic.cs、src/LampColor.cs
+削除なし。JapaneseTrafficAI.dll は参照や同梱を行わず、標準の車両灯火信号を通じて連携します。
+
+Visual Studioでsrc/VehicleLamp.csprojを開きます。.NET開発環境とNuGet復元が必要です。
+別の場所にCS1をインストールした場合はGameManagedをCities_Skylines\Cities_Data\Managedの
+絶対パスに変更します。Assembly-CSharp、ICities、ColossalManaged、UnityEngineを参照します。
+Releaseでビルド後、VehicleLamp.dllとCitiesHarmony.API.dllのみをMODフォルダーにコピーします。
+ゲーム本体のDLL、CitiesHarmony.Harmony.dllは配布対象に含めません。
+
+本配布DLLはMono C#コンパイラ、.NET Framework 3.5参照ライブラリ、CSMのビルド用CS1参照
+アセンブリ、CitiesHarmony.API 2.2.0、CitiesHarmony.Harmony 2.2.2を使用しました。
+tests/Checks.csは、srcの全CSファイルと同じ参照を使い一緒にコンソールアプリとして
+コンパイルするオフラインテストです。MODには含めません。実行フォルダーにXMLの試験用一時ファイルを作成します。
+RGBとカラーコード、色設定の保存と初期化、発光強度、左右それぞれ60秒間の信号待ち、模擬iマップ、車線方向、JapaneseTrafficAI 0.12.0.0の信号を模した波形等を確認しています。
+2.7では195項目のオフラインテストを実行しました。CS1のRenderManager.CameraInfoで
+CheckRenderDistanceを呼び出し、灯火のLOD判定と比べました。カメラの左右5方向、傾き3通り、
+車種別のLOD距離7通り、位置14通りの計1,470通りで一致しました（詳細661、簡易809）。
+手動上限の無効化と再有効化、旧設定の継承も確認しています。
+車両の表示範囲の判定は、標準の描画処理に任せています。自動連動時は、ゲームから渡される
+対象車両にMOD側の距離上限を適用しません。実ゲームの描画対象台数やFPSは未測定です。
+模擬車体では、詳細モデルと簡易モデルの表面位置に30cmの前後差を設定しました。
+8通りの距離、2種類の投影、4方向の車体、3種類の高さ、3種類の横位置、3灯の組み合わせで
+1,728通りの投影を計算し、発光中心と簡易描画の四隅のずれを検査しました。カメラの焦点距離を
+1,600ピクセル相当としたテストで最大差は約0.0264ピクセルです。実機の描画誤差は未測定です。
+別途、Vehicle.RenderInstance と VehicleManager.EndRenderingImpl のHarmonyパッチを
+オフラインで適用・解除しました。Unityのネイティブ描画機能はこの環境では呼び出せません。
+実際のゲーム、遠距離での発色・位置・FPS、設定画面の表示、Visual Studioでのビルド、
+2つのMODの同時実行は未検証です。

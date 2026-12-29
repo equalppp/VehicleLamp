@@ -1,0 +1,198 @@
+PASS day cruise
+PASS night cruise
+PASS slight deceleration
+PASS hard braking day/night
+PASS hysteresis
+PASS hold
+PASS acceleration
+PASS stopped
+PASS waiting at junction
+PASS blink cycle
+PASS countersteer
+PASS native right
+PASS signal off
+PASS profile and clamps
+PASS default XML
+PASS right lane change
+PASS left lane change
+PASS no lane change
+PASS left turn
+PASS right turn
+PASS road bend
+PASS new lane targeted before right shift
+PASS new lane targeted before left shift
+PASS parallel travel
+PASS target behind
+PASS hex color normalized
+PASS hex without prefix
+PASS reject incomplete or invalid color
+PASS RGB sliders independent with clamping
+PASS rear material selection
+PASS black suppresses added light
+PASS 21 percent brighter at the old default
+PASS default orange hue preserved
+PASS linear orange hue matches gamma target
+PASS particle tint compensation
+PASS orange stays distinct across the original slider and profile range
+PASS arbitrary indicator color without orange leakage
+PASS custom rear hue and brighter braking
+PASS original red brightness retained
+PASS 60s stopped with steady brake and 100 flashes Left
+PASS release after departure Left
+PASS turn first detected at standstill Left
+PASS straight path clears previous turn Left
+PASS route change clears waiting turn Left
+PASS 60s stopped with steady brake and 100 flashes Right
+PASS release after departure Right
+PASS turn first detected at standstill Right
+PASS straight path clears previous turn Right
+PASS route change clears waiting turn Right
+PASS lane change is not latched at a stop
+PASS lost path clears the turn
+PASS hazards override a stopped turn
+PASS resume waiting turn after hazards
+PASS all slider maxima doubled
+PASS unchanged lower bounds
+PASS 2.3 settings are not auto-boosted
+PASS 2.3 response retained, intensity 0.05
+PASS all 320 indicator steps increase with same input hue, intensity 0.05
+PASS signal and hazard maximum gain x2, intensity 0.05
+PASS custom and red maximum gain x2, old limit 4 intensity 0.05
+PASS custom and red maximum gain x2, old limit 8 intensity 0.05
+PASS 2.3 response retained, intensity 1
+PASS all 320 indicator steps increase with same input hue, intensity 1
+PASS signal and hazard maximum gain x2, intensity 1
+PASS custom and red maximum gain x2, old limit 4 intensity 1
+PASS custom and red maximum gain x2, old limit 8 intensity 1
+PASS 2.3 response retained, intensity 6
+PASS all 320 indicator steps increase with same input hue, intensity 6
+PASS signal and hazard maximum gain x2, intensity 6
+PASS custom and red maximum gain x2, old limit 4 intensity 6
+PASS custom and red maximum gain x2, old limit 8 intensity 6
+PASS default distance
+PASS upgrade default distance 2.0
+PASS upgrade default distance 2.1
+PASS upgrade default distance 2.2
+PASS upgrade default distance 2.3
+PASS upgrade default distance 2.4
+PASS pre-version distance
+PASS preserve custom distance
+PASS upper distance limit
+PASS lower distance limit
+PASS migration on other setting edit
+PASS new 140 m choice persists
+PASS max distance persists alongside color and intensity
+PASS distant lamp size bounded
+PASS rear light centroid
+PASS rear visibility
+PASS front visibility
+PASS no phantom indicator at distance
+PASS lamp quad
+PASS 16-bit mesh batch limit
+PASS batch reuse
+PASS CS1 vehicle render pass signature
+PASS vehicle visibility is the default limit
+PASS short vehicle LOD switches before 140 m
+PASS long vehicle LOD keeps full lights past 140 m
+PASS two vehicle prefabs at the same position have respective LODs
+PASS submitted vehicles beyond 1000 m retain lights
+PASS centered vehicle uses detailed mesh
+PASS CS1 camera angle changes LOD at constant distance
+Vehicle LOD comparisons 1470 full 661 LOD 809
+PASS vehicle LOD boundary and camera sweep
+PASS 2.6 automatic upgrade retains earlier manual cap
+PASS disabling automatic range restores prior cap on reload
+PASS manual range limits visibility only 10
+PASS manual range limits visibility only 140
+PASS manual range limits visibility only 400
+PASS manual range limits visibility only 1000
+PASS re-enable automatic range preserves custom profile and colors
+PASS separate units stay on their respective lenses
+PASS 30 cm deeper LOD keeps XYZ and only affects depth allowance
+PASS ignore invalid or remote triangles
+PASS missing LOD data leaves anchors alone
+PASS opposite panel does not push front lenses
+PASS front panel cover
+PASS limit depth allowance
+PASS a bridging UV strip joins a continuous light
+PASS fragmented assets have bounded distant geometry
+PASS missing and empty surfaces do not create lights
+PASS 2.5 user settings retained
+Projection cases 1728, maximum difference in pixels 0.02636752
+PASS screen positions stable across body LOD, camera angle, range and projection
+PASS 1000 names, all 29 default rates from 86 through 114
+PASS stable per prefab
+PASS hazards override route at 3x speed, flashes/min 60
+PASS hazards override route at 3x speed, flashes/min 86
+PASS hazards override route at 3x speed, flashes/min 100
+PASS hazards override route at 3x speed, flashes/min 114
+PASS hazards override route at 3x speed, flashes/min 120
+PASS hazards keep off phase against left prediction
+PASS second synchronized courtesy flash
+PASS return to turn signal
+PASS JapaneseTrafficAI z and w pulses
+PASS mask duplicate lights, preserve headlights
+PASS left lamp channel
+PASS no indicator without i, preserve stock brakes
+PASS right lamp channel
+PASS identical brake mask during either turn
+PASS legacy defaults upgraded
+PASS sliders survive reload and old value can be reselected
+PASS preserve car overrides and comments
+PASS old file gets default colors
+PASS rear color independent
+PASS colors, brightness and vehicle overrides survive reload
+PASS invalid edit leaves file unchanged
+PASS reset only the indicator group
+PASS reset only the rear color
+PASS invalid color in XML has isolated fallback
+PASS expanded limits persist alongside profile and color settings
+PASS legacy custom values preserved
+PASS limit high rate
+PASS limit low rate
+PASS settings entry point
+PASS mapped TailLeft
+PASS mapped TailRight
+PASS mapped High
+PASS mapped RearLeft
+PASS mapped RearRight
+PASS mapped FrontLeft
+PASS mapped FrontRight
+PASS source UV center retained at distance TailLeft
+PASS source UV center retained at distance TailRight
+PASS source UV center retained at distance High
+PASS source UV center retained at distance RearLeft
+PASS source UV center retained at distance RearRight
+PASS source UV center retained at distance FrontLeft
+PASS source UV center retained at distance FrontRight
+PASS signal sits above the red surface
+PASS UV area conservation
+PASS rear left orientation
+PASS front right orientation
+PASS manual precedence
+PASS manual high lamp retained at distance
+PASS no manual or fallback indicator without i-map
+PASS no front estimate
+PASS rear-only amber pair allowed
+PASS unpaired amber is rejected
+PASS missing brake side mirrored with matching area
+PASS white-only i-map never becomes amber
+PASS single-texel UV and mirrored winding
+PASS no invented high lamp
+PASS fallback enabled
+PASS fallback projected to panel
+PASS estimated tail retained at distance
+PASS fallback disabled
+PASS CS1 static RenderInstance
+PASS patch parameter cameraInfo
+PASS patch parameter info
+PASS patch parameter position
+PASS patch parameter rotation
+PASS patch parameter swayPosition
+PASS patch parameter lightState
+PASS patch parameter velocity
+PASS patch parameter acceleration
+PASS patch parameter flags
+PASS patch parameter id
+PASS patch parameter overground
+195 checks passed
